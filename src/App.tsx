@@ -4,7 +4,7 @@ import { Container } from './App.styled';
 function App() {
   return (
     <Container>
-      <Button>Click me</Button>
+      <Button>Touch me</Button>
     </Container>
   );
 }
