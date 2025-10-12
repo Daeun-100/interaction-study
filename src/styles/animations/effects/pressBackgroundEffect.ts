@@ -1,6 +1,6 @@
-import { ANIMATION_DURATION } from '@/constants/animation';
-import type { TouchState } from '@/types/touchState';
+import type { TouchState } from '@/styles/animations/effects/touchState';
 import { css } from '@emotion/react';
+import { ANIMATION_DURATION } from './constants';
 
 type Props = {
   activeColor: string;

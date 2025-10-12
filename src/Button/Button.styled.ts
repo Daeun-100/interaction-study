@@ -1,10 +1,8 @@
 import styled from '@emotion/styled';
-import {
-  type TouchState,
-  pressScaleEffect,
-  backgroundPressEffect,
-  interactionTransition,
-} from '../styles/animations/effects';
+import type { TouchState } from '@/styles/animations/effects/touchState';
+import { pressScaleEffect } from '../styles/animations/effects/pressScaleEffect';
+import { pressBackgroundEffect } from '../styles/animations/effects/pressBackgroundEffect';
+import { interactionTransition } from '../styles/animations/effects/interactionTransition';
 
 export const StyledButton = styled.button<{ $touchState: TouchState }>`
   color: white;
@@ -22,5 +20,5 @@ export const StyledButton = styled.button<{ $touchState: TouchState }>`
   ${interactionTransition}
   ${({ $touchState }) => pressScaleEffect($touchState)}
   ${({ $touchState }) =>
-    backgroundPressEffect({ activeColor: '#f53e41', touchState: $touchState })}
+    pressBackgroundEffect({ activeColor: '#f53e41', touchState: $touchState })}
 `;

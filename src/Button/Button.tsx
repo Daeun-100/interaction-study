@@ -1,7 +1,7 @@
 import { useState } from 'react';
 import type { ButtonHTMLAttributes } from 'react';
 import { StyledButton } from './Button.styled';
-import type { TouchState } from '../styles/animations/effects';
+import type { TouchState } from '@/styles/animations/effects/touchState';
 
 interface ButtonProps extends ButtonHTMLAttributes<HTMLButtonElement> {
   children: React.ReactNode;
